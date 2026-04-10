@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-slate antialiased;
+  }
+
+  * {
+    @apply border-white/10;
+  }
+
+  ::selection {
+    background: rgba(31, 157, 104, 0.18);
+    color: #0d3b2a;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply relative overflow-hidden py-20 sm:py-24 lg:py-28;
+  }
+
+  .glass-panel {
+    @apply border border-white/50 bg-white/80 backdrop-blur-xl;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-forest via-emerald to-green-500 bg-clip-text text-transparent;
+  }
+}
